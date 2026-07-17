@@ -1,0 +1,51 @@
+{
+  "name": "ngocok",
+  "version": "1.0.0",
+  "description": "🥜 CLI automation tool for harvesting Kiro OAuth refresh tokens and Cloudflare Workers AI API tokens with multi-worker parallel processing and comprehensive error tracking",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "kiro",
+    "cloudflare",
+    "automation",
+    "cli",
+    "puppeteer",
+    "token-harvesting",
+    "oauth",
+    "workers-ai",
+    "parallel-processing",
+    "browser-automation"
+  ],
+  "author": {
+    "name": "Moyy",
+    "url": "https://github.com/mocasus"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mocasus/ngocok.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mocasus/ngocok/issues"
+  },
+  "homepage": "https://github.com/mocasus/ngocok#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "ansi-colors": "^4.1.3",
+    "cli-progress": "^3.12.0",
+    "inquirer": "^9.3.7",
+    "puppeteer": "^24.43.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "eslint": "^10.6.0",
+    "eslint-plugin-node": "^11.1.0"
+  }
+}
