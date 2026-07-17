@@ -146,7 +146,7 @@ function displayInfoPanel() {
     const innerWidth = labelWidth + 3 + maxValueLen;
     const boxWidth = innerWidth + 4;
 
-    const title = "🌱 Bercocok Tanam CLI 🌱";
+    const title = "🥜 Ngocok CLI 🥜";
     const titleDisplayLen = title.length + 2;
     const titlePadLeft = Math.floor((boxWidth - 2 - titleDisplayLen) / 2);
     const titlePadRight = boxWidth - titleDisplayLen - titlePadLeft;
