@@ -328,7 +328,6 @@ ISC
 
 **Moyy**
 - GitHub: [@mocasus](https://github.com/mocasus)
-- Patreon: [Support Development](https://patreon.com/fazrilsh)
 
 ## 🙏 Acknowledgements
 
@@ -352,7 +351,6 @@ Contributions welcome! Please ensure:
 
 - **Issues**: [GitHub Issues](https://github.com/mocasus/ngocok/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/mocasus/ngocok/discussions)
-- **Sponsor**: [Patreon](https://patreon.com/fazrilsh)
 
 For security vulnerabilities, please email directly instead of opening a public issue.
 
